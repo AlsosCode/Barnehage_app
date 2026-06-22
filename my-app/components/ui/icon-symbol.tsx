@@ -18,6 +18,15 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'pencil': 'edit',
+  'person.fill.checkmark': 'verified-user',
+  'clock.fill': 'access-time',
+  'square.and.pencil': 'edit-note',
+  'chart.bar.fill': 'bar-chart',
+  'newspaper.fill': 'article',
+  'message.fill': 'message',
+  'person.crop.circle.badge.plus': 'person-add',
+  'soccerball': 'sports-soccer',
 } as IconMapping;
 
 /**

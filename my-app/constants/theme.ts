@@ -205,6 +205,25 @@ export const Shadows = {
   },
 };
 
+// World Cup / Football theme palette
+export const FootballColors = {
+  pitchGreen:  '#006633',
+  pitchDark:   '#004d26',
+  gold:        '#D4AF37',
+  goldLight:   '#F5E27A',
+  navy:        '#0A192F',
+  navyLight:   '#112240',
+  cardBg:      '#1a2744',
+  textPrimary: '#FFFFFF',
+  textSecond:  '#A8B2D8',
+  win:         '#22c55e',
+  draw:        '#f59e0b',
+  loss:        '#ef4444',
+  barHome:     '#3b82f6',
+  barDraw:     '#6b7280',
+  barAway:     '#f97316',
+};
+
 export const Fonts = Platform.select({
   ios: {
     /** iOS `UIFontDescriptorSystemDesignDefault` */

@@ -175,12 +175,109 @@ export const statsAPI = {
   },
 };
 
+// Football / World Cup types
+export interface FootballTeam {
+  id: string;
+  name: string;
+  flag: string;
+  confederation: string;
+  eloRating: number;
+  fifaRanking: number;
+  worldCupWins: number;
+  worldCupAppearances: number;
+  group2026: string;
+  bestFinish: string;
+  form2026: {
+    played: number;
+    wins: number;
+    draws: number;
+    losses: number;
+    goalsFor: number;
+    goalsAgainst: number;
+    points: number;
+  };
+}
+
+export interface PredictionResult {
+  homeTeam: FootballTeam;
+  awayTeam: FootballTeam;
+  prediction: {
+    expectedGoals: { home: number; away: number };
+    probabilities: { homeWin: number; draw: number; awayWin: number };
+    mostLikelyScore: { homeGoals: number; awayGoals: number; probability: number };
+    topScorelines: { score: string; probability: number }[];
+    verdict: string;
+  };
+}
+
+export interface GroupRow {
+  team: { id: string; name: string; flag: string };
+  played: number;
+  wins: number;
+  draws: number;
+  losses: number;
+  goalsFor: number;
+  goalsAgainst: number;
+  goalDiff: number;
+  points: number;
+}
+
+export interface Match2026 {
+  id: number;
+  group: string;
+  homeTeam: string;
+  awayTeam: string;
+  homeGoals: number;
+  awayGoals: number;
+  date: string;
+  stage: string;
+  matchday: number;
+  homeTeamName: string;
+  homeTeamFlag: string;
+  awayTeamName: string;
+  awayTeamFlag: string;
+}
+
+export interface WCHistory {
+  year: number;
+  host: string;
+  winner: { id: string; name: string; flag: string };
+  runnerUp: { id: string; name: string; flag: string };
+  third: { id: string; name: string; flag: string };
+  topScorer: string;
+  topScorerGoals: number;
+  totalGoals: number;
+  final: { home: string; away: string; homeGoals: number; awayGoals: number; pens?: string };
+}
+
+// Football / World Cup API
+export const footballAPI = {
+  getTeams: (): Promise<FootballTeam[]> =>
+    apiCall<FootballTeam[]>('/football/teams'),
+
+  getStandings: (): Promise<Record<string, GroupRow[]>> =>
+    apiCall<Record<string, GroupRow[]>>('/football/standings'),
+
+  getRecentMatches: (limit = 12): Promise<Match2026[]> =>
+    apiCall<Match2026[]>(`/football/matches/recent?limit=${limit}`),
+
+  getHistory: (): Promise<WCHistory[]> =>
+    apiCall<WCHistory[]>('/football/history'),
+
+  predict: (homeTeam: string, awayTeam: string): Promise<PredictionResult> =>
+    apiCall<PredictionResult>('/football/predict', {
+      method: 'POST',
+      body: JSON.stringify({ homeTeam, awayTeam }),
+    }),
+};
+
 // Export all APIs as a single object
 const api = {
   children: childrenAPI,
   parents: parentsAPI,
   activities: activitiesAPI,
   stats: statsAPI,
+  football: footballAPI,
 };
 
 export default api;

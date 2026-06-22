@@ -1,0 +1,230 @@
+{
+  "teams": [
+    { "id": "MEX", "name": "Mexico", "flag": "🇲🇽", "confederation": "CONCACAF", "eloRating": 1668, "fifaRanking": 16, "worldCupWins": 0, "worldCupAppearances": 17, "group2026": "A", "bestFinish": "QF" },
+    { "id": "RSA", "name": "South Africa", "flag": "🇿🇦", "confederation": "CAF", "eloRating": 1472, "fifaRanking": 62, "worldCupWins": 0, "worldCupAppearances": 3, "group2026": "A", "bestFinish": "GS" },
+    { "id": "KOR", "name": "South Korea", "flag": "🇰🇷", "confederation": "AFC", "eloRating": 1615, "fifaRanking": 23, "worldCupWins": 0, "worldCupAppearances": 11, "group2026": "A", "bestFinish": "SF" },
+    { "id": "CZE", "name": "Czech Republic", "flag": "🇨🇿", "confederation": "UEFA", "eloRating": 1508, "fifaRanking": 37, "worldCupWins": 0, "worldCupAppearances": 9, "group2026": "A", "bestFinish": "GS" },
+
+    { "id": "CAN", "name": "Canada", "flag": "🇨🇦", "confederation": "CONCACAF", "eloRating": 1540, "fifaRanking": 47, "worldCupWins": 0, "worldCupAppearances": 2, "group2026": "B", "bestFinish": "GS" },
+    { "id": "BIH", "name": "Bosnia & Herz.", "flag": "🇧🇦", "confederation": "UEFA", "eloRating": 1455, "fifaRanking": 55, "worldCupWins": 0, "worldCupAppearances": 1, "group2026": "B", "bestFinish": "GS" },
+    { "id": "SUI", "name": "Switzerland", "flag": "🇨🇭", "confederation": "UEFA", "eloRating": 1608, "fifaRanking": 20, "worldCupWins": 0, "worldCupAppearances": 12, "group2026": "B", "bestFinish": "QF" },
+    { "id": "QAT", "name": "Qatar", "flag": "🇶🇦", "confederation": "AFC", "eloRating": 1342, "fifaRanking": 80, "worldCupWins": 0, "worldCupAppearances": 1, "group2026": "B", "bestFinish": "GS" },
+
+    { "id": "BRA", "name": "Brazil", "flag": "🇧🇷", "confederation": "CONMEBOL", "eloRating": 1840, "fifaRanking": 5, "worldCupWins": 5, "worldCupAppearances": 22, "group2026": "C", "bestFinish": "W" },
+    { "id": "MAR", "name": "Morocco", "flag": "🇲🇦", "confederation": "CAF", "eloRating": 1648, "fifaRanking": 13, "worldCupWins": 0, "worldCupAppearances": 10, "group2026": "C", "bestFinish": "SF" },
+    { "id": "SCO", "name": "Scotland", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "confederation": "UEFA", "eloRating": 1525, "fifaRanking": 38, "worldCupWins": 0, "worldCupAppearances": 8, "group2026": "C", "bestFinish": "GS" },
+    { "id": "HAI", "name": "Haiti", "flag": "🇭🇹", "confederation": "CONCACAF", "eloRating": 1335, "fifaRanking": 95, "worldCupWins": 0, "worldCupAppearances": 2, "group2026": "C", "bestFinish": "GS" },
+
+    { "id": "USA", "name": "United States", "flag": "🇺🇸", "confederation": "CONCACAF", "eloRating": 1640, "fifaRanking": 14, "worldCupWins": 0, "worldCupAppearances": 11, "group2026": "D", "bestFinish": "SF" },
+    { "id": "AUS", "name": "Australia", "flag": "🇦🇺", "confederation": "AFC", "eloRating": 1598, "fifaRanking": 24, "worldCupWins": 0, "worldCupAppearances": 6, "group2026": "D", "bestFinish": "QF" },
+    { "id": "TUR", "name": "Türkiye", "flag": "🇹🇷", "confederation": "UEFA", "eloRating": 1548, "fifaRanking": 30, "worldCupWins": 0, "worldCupAppearances": 2, "group2026": "D", "bestFinish": "3rd" },
+    { "id": "PAR", "name": "Paraguay", "flag": "🇵🇾", "confederation": "CONMEBOL", "eloRating": 1492, "fifaRanking": 51, "worldCupWins": 0, "worldCupAppearances": 8, "group2026": "D", "bestFinish": "QF" },
+
+    { "id": "GER", "name": "Germany", "flag": "🇩🇪", "confederation": "UEFA", "eloRating": 1771, "fifaRanking": 12, "worldCupWins": 4, "worldCupAppearances": 20, "group2026": "E", "bestFinish": "W" },
+    { "id": "CIV", "name": "Ivory Coast", "flag": "🇨🇮", "confederation": "CAF", "eloRating": 1488, "fifaRanking": 48, "worldCupWins": 0, "worldCupAppearances": 3, "group2026": "E", "bestFinish": "GS" },
+    { "id": "ECU", "name": "Ecuador", "flag": "🇪🇨", "confederation": "CONMEBOL", "eloRating": 1590, "fifaRanking": 29, "worldCupWins": 0, "worldCupAppearances": 4, "group2026": "E", "bestFinish": "R16" },
+    { "id": "CUW", "name": "Curaçao", "flag": "🇨🇼", "confederation": "CONCACAF", "eloRating": 1328, "fifaRanking": 103, "worldCupWins": 0, "worldCupAppearances": 1, "group2026": "E", "bestFinish": "GS" },
+
+    { "id": "NED", "name": "Netherlands", "flag": "🇳🇱", "confederation": "UEFA", "eloRating": 1756, "fifaRanking": 7, "worldCupWins": 0, "worldCupAppearances": 11, "group2026": "F", "bestFinish": "F" },
+    { "id": "JPN", "name": "Japan", "flag": "🇯🇵", "confederation": "AFC", "eloRating": 1652, "fifaRanking": 18, "worldCupWins": 0, "worldCupAppearances": 8, "group2026": "F", "bestFinish": "QF" },
+    { "id": "SWE", "name": "Sweden", "flag": "🇸🇪", "confederation": "UEFA", "eloRating": 1518, "fifaRanking": 35, "worldCupWins": 0, "worldCupAppearances": 12, "group2026": "F", "bestFinish": "3rd" },
+    { "id": "TUN", "name": "Tunisia", "flag": "🇹🇳", "confederation": "CAF", "eloRating": 1480, "fifaRanking": 58, "worldCupWins": 0, "worldCupAppearances": 6, "group2026": "F", "bestFinish": "GS" },
+
+    { "id": "BEL", "name": "Belgium", "flag": "🇧🇪", "confederation": "UEFA", "eloRating": 1738, "fifaRanking": 3, "worldCupWins": 0, "worldCupAppearances": 14, "group2026": "G", "bestFinish": "3rd" },
+    { "id": "EGY", "name": "Egypt", "flag": "🇪🇬", "confederation": "CAF", "eloRating": 1530, "fifaRanking": 43, "worldCupWins": 0, "worldCupAppearances": 3, "group2026": "G", "bestFinish": "GS" },
+    { "id": "IRN", "name": "Iran", "flag": "🇮🇷", "confederation": "AFC", "eloRating": 1538, "fifaRanking": 28, "worldCupWins": 0, "worldCupAppearances": 6, "group2026": "G", "bestFinish": "GS" },
+    { "id": "NZL", "name": "New Zealand", "flag": "🇳🇿", "confederation": "OFC", "eloRating": 1360, "fifaRanking": 101, "worldCupWins": 0, "worldCupAppearances": 2, "group2026": "G", "bestFinish": "GS" },
+
+    { "id": "ESP", "name": "Spain", "flag": "🇪🇸", "confederation": "UEFA", "eloRating": 1782, "fifaRanking": 8, "worldCupWins": 1, "worldCupAppearances": 16, "group2026": "H", "bestFinish": "W" },
+    { "id": "CPV", "name": "Cape Verde", "flag": "🇨🇻", "confederation": "CAF", "eloRating": 1385, "fifaRanking": 85, "worldCupWins": 0, "worldCupAppearances": 1, "group2026": "H", "bestFinish": "GS" },
+    { "id": "KSA", "name": "Saudi Arabia", "flag": "🇸🇦", "confederation": "AFC", "eloRating": 1498, "fifaRanking": 52, "worldCupWins": 0, "worldCupAppearances": 6, "group2026": "H", "bestFinish": "R16" },
+    { "id": "URU", "name": "Uruguay", "flag": "🇺🇾", "confederation": "CONMEBOL", "eloRating": 1698, "fifaRanking": 17, "worldCupWins": 2, "worldCupAppearances": 14, "group2026": "H", "bestFinish": "W" },
+
+    { "id": "FRA", "name": "France", "flag": "🇫🇷", "confederation": "UEFA", "eloRating": 1852, "fifaRanking": 2, "worldCupWins": 2, "worldCupAppearances": 16, "group2026": "I", "bestFinish": "W" },
+    { "id": "SEN", "name": "Senegal", "flag": "🇸🇳", "confederation": "CAF", "eloRating": 1628, "fifaRanking": 19, "worldCupWins": 0, "worldCupAppearances": 3, "group2026": "I", "bestFinish": "QF" },
+    { "id": "NOR", "name": "Norway", "flag": "🇳🇴", "confederation": "UEFA", "eloRating": 1618, "fifaRanking": 25, "worldCupWins": 0, "worldCupAppearances": 3, "group2026": "I", "bestFinish": "QF" },
+    { "id": "IRQ", "name": "Iraq", "flag": "🇮🇶", "confederation": "AFC", "eloRating": 1375, "fifaRanking": 79, "worldCupWins": 0, "worldCupAppearances": 5, "group2026": "I", "bestFinish": "GS" },
+
+    { "id": "ARG", "name": "Argentina", "flag": "🇦🇷", "confederation": "CONMEBOL", "eloRating": 1872, "fifaRanking": 1, "worldCupWins": 3, "worldCupAppearances": 18, "group2026": "J", "bestFinish": "W" },
+    { "id": "ALG", "name": "Algeria", "flag": "🇩🇿", "confederation": "CAF", "eloRating": 1520, "fifaRanking": 41, "worldCupWins": 0, "worldCupAppearances": 4, "group2026": "J", "bestFinish": "R16" },
+    { "id": "AUT", "name": "Austria", "flag": "🇦🇹", "confederation": "UEFA", "eloRating": 1558, "fifaRanking": 32, "worldCupWins": 0, "worldCupAppearances": 7, "group2026": "J", "bestFinish": "3rd" },
+    { "id": "JOR", "name": "Jordan", "flag": "🇯🇴", "confederation": "AFC", "eloRating": 1365, "fifaRanking": 86, "worldCupWins": 0, "worldCupAppearances": 1, "group2026": "J", "bestFinish": "GS" },
+
+    { "id": "POR", "name": "Portugal", "flag": "🇵🇹", "confederation": "UEFA", "eloRating": 1748, "fifaRanking": 6, "worldCupWins": 0, "worldCupAppearances": 8, "group2026": "K", "bestFinish": "3rd" },
+    { "id": "COD", "name": "DR Congo", "flag": "🇨🇩", "confederation": "CAF", "eloRating": 1445, "fifaRanking": 64, "worldCupWins": 0, "worldCupAppearances": 2, "group2026": "K", "bestFinish": "GS" },
+    { "id": "UZB", "name": "Uzbekistan", "flag": "🇺🇿", "confederation": "AFC", "eloRating": 1315, "fifaRanking": 110, "worldCupWins": 0, "worldCupAppearances": 1, "group2026": "K", "bestFinish": "GS" },
+    { "id": "COL", "name": "Colombia", "flag": "🇨🇴", "confederation": "CONMEBOL", "eloRating": 1672, "fifaRanking": 9, "worldCupWins": 0, "worldCupAppearances": 7, "group2026": "K", "bestFinish": "QF" },
+
+    { "id": "ENG", "name": "England", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "confederation": "UEFA", "eloRating": 1790, "fifaRanking": 4, "worldCupWins": 1, "worldCupAppearances": 16, "group2026": "L", "bestFinish": "W" },
+    { "id": "CRO", "name": "Croatia", "flag": "🇭🇷", "confederation": "UEFA", "eloRating": 1722, "fifaRanking": 10, "worldCupWins": 0, "worldCupAppearances": 7, "group2026": "L", "bestFinish": "F" },
+    { "id": "GHA", "name": "Ghana", "flag": "🇬🇭", "confederation": "CAF", "eloRating": 1512, "fifaRanking": 56, "worldCupWins": 0, "worldCupAppearances": 4, "group2026": "L", "bestFinish": "QF" },
+    { "id": "PAN", "name": "Panama", "flag": "🇵🇦", "confederation": "CONCACAF", "eloRating": 1382, "fifaRanking": 77, "worldCupWins": 0, "worldCupAppearances": 2, "group2026": "L", "bestFinish": "GS" }
+  ],
+
+  "worldCups": [
+    {
+      "year": 1994, "host": "USA", "winner": "BRA", "runnerUp": "ITA", "third": "SWE", "fourth": "BUL",
+      "topScorer": "Oleg Salenko / Hristo Stoichkov", "topScorerGoals": 6,
+      "totalGoals": 141, "matchesPlayed": 52,
+      "keyMatches": [
+        { "round": "QF", "home": "BRA", "away": "NED", "homeGoals": 3, "awayGoals": 2 },
+        { "round": "QF", "home": "BUL", "away": "GER", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "QF", "home": "ITA", "away": "ESP", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "QF", "home": "SWE", "away": "ROM", "homeGoals": 2, "awayGoals": 2, "pens": "SWE" },
+        { "round": "SF", "home": "BRA", "away": "SWE", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "SF", "home": "ITA", "away": "BUL", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "3rd", "home": "SWE", "away": "BUL", "homeGoals": 4, "awayGoals": 0 },
+        { "round": "F", "home": "BRA", "away": "ITA", "homeGoals": 0, "awayGoals": 0, "pens": "BRA" }
+      ]
+    },
+    {
+      "year": 1998, "host": "FRA", "winner": "FRA", "runnerUp": "BRA", "third": "CRO", "fourth": "NED",
+      "topScorer": "Davor Šuker", "topScorerGoals": 6,
+      "totalGoals": 171, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "FRA", "away": "ITA", "homeGoals": 0, "awayGoals": 0, "pens": "FRA" },
+        { "round": "QF", "home": "BRA", "away": "DEN", "homeGoals": 3, "awayGoals": 2 },
+        { "round": "QF", "home": "NED", "away": "ARG", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "QF", "home": "GER", "away": "CRO", "homeGoals": 0, "awayGoals": 3 },
+        { "round": "SF", "home": "BRA", "away": "NED", "homeGoals": 1, "awayGoals": 1, "pens": "BRA" },
+        { "round": "SF", "home": "FRA", "away": "CRO", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "3rd", "home": "CRO", "away": "NED", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "F", "home": "FRA", "away": "BRA", "homeGoals": 3, "awayGoals": 0 }
+      ]
+    },
+    {
+      "year": 2002, "host": "KOR/JPN", "winner": "BRA", "runnerUp": "GER", "third": "TUR", "fourth": "KOR",
+      "topScorer": "Ronaldo", "topScorerGoals": 8,
+      "totalGoals": 161, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "BRA", "away": "ENG", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "QF", "home": "GER", "away": "USA", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "QF", "home": "KOR", "away": "ESP", "homeGoals": 0, "awayGoals": 0, "pens": "KOR" },
+        { "round": "QF", "home": "TUR", "away": "SEN", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "SF", "home": "BRA", "away": "TUR", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "SF", "home": "GER", "away": "KOR", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "3rd", "home": "TUR", "away": "KOR", "homeGoals": 3, "awayGoals": 2 },
+        { "round": "F", "home": "BRA", "away": "GER", "homeGoals": 2, "awayGoals": 0 }
+      ]
+    },
+    {
+      "year": 2006, "host": "GER", "winner": "ITA", "runnerUp": "FRA", "third": "GER", "fourth": "POR",
+      "topScorer": "Miroslav Klose", "topScorerGoals": 5,
+      "totalGoals": 147, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "GER", "away": "ARG", "homeGoals": 1, "awayGoals": 1, "pens": "GER" },
+        { "round": "QF", "home": "ITA", "away": "UKR", "homeGoals": 3, "awayGoals": 0 },
+        { "round": "QF", "home": "ENG", "away": "POR", "homeGoals": 0, "awayGoals": 0, "pens": "POR" },
+        { "round": "QF", "home": "FRA", "away": "BRA", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "SF", "home": "GER", "away": "ITA", "homeGoals": 0, "awayGoals": 2 },
+        { "round": "SF", "home": "FRA", "away": "POR", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "3rd", "home": "GER", "away": "POR", "homeGoals": 3, "awayGoals": 1 },
+        { "round": "F", "home": "ITA", "away": "FRA", "homeGoals": 1, "awayGoals": 1, "pens": "ITA" }
+      ]
+    },
+    {
+      "year": 2010, "host": "RSA", "winner": "ESP", "runnerUp": "NED", "third": "GER", "fourth": "URU",
+      "topScorer": "Thomas Müller / David Villa", "topScorerGoals": 5,
+      "totalGoals": 145, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "NED", "away": "BRA", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "QF", "home": "URU", "away": "GHA", "homeGoals": 1, "awayGoals": 1, "pens": "URU" },
+        { "round": "QF", "home": "ARG", "away": "GER", "homeGoals": 0, "awayGoals": 4 },
+        { "round": "QF", "home": "ESP", "away": "PAR", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "SF", "home": "URU", "away": "NED", "homeGoals": 2, "awayGoals": 3 },
+        { "round": "SF", "home": "GER", "away": "ESP", "homeGoals": 0, "awayGoals": 1 },
+        { "round": "3rd", "home": "GER", "away": "URU", "homeGoals": 3, "awayGoals": 2 },
+        { "round": "F", "home": "NED", "away": "ESP", "homeGoals": 0, "awayGoals": 1 }
+      ]
+    },
+    {
+      "year": 2014, "host": "BRA", "winner": "GER", "runnerUp": "ARG", "third": "NED", "fourth": "BRA",
+      "topScorer": "James Rodríguez", "topScorerGoals": 6,
+      "totalGoals": 171, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "FRA", "away": "GER", "homeGoals": 0, "awayGoals": 1 },
+        { "round": "QF", "home": "BRA", "away": "COL", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "QF", "home": "ARG", "away": "BEL", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "QF", "home": "NED", "away": "CRC", "homeGoals": 0, "awayGoals": 0, "pens": "NED" },
+        { "round": "SF", "home": "BRA", "away": "GER", "homeGoals": 1, "awayGoals": 7 },
+        { "round": "SF", "home": "ARG", "away": "NED", "homeGoals": 0, "awayGoals": 0, "pens": "ARG" },
+        { "round": "3rd", "home": "BRA", "away": "NED", "homeGoals": 0, "awayGoals": 3 },
+        { "round": "F", "home": "GER", "away": "ARG", "homeGoals": 1, "awayGoals": 0 }
+      ]
+    },
+    {
+      "year": 2018, "host": "RUS", "winner": "FRA", "runnerUp": "CRO", "third": "BEL", "fourth": "ENG",
+      "topScorer": "Harry Kane", "topScorerGoals": 6,
+      "totalGoals": 169, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "URU", "away": "FRA", "homeGoals": 0, "awayGoals": 2 },
+        { "round": "QF", "home": "BRA", "away": "BEL", "homeGoals": 1, "awayGoals": 2 },
+        { "round": "QF", "home": "RUS", "away": "CRO", "homeGoals": 2, "awayGoals": 2, "pens": "CRO" },
+        { "round": "QF", "home": "SWE", "away": "ENG", "homeGoals": 0, "awayGoals": 2 },
+        { "round": "SF", "home": "FRA", "away": "BEL", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "SF", "home": "CRO", "away": "ENG", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "3rd", "home": "BEL", "away": "ENG", "homeGoals": 2, "awayGoals": 0 },
+        { "round": "F", "home": "FRA", "away": "CRO", "homeGoals": 4, "awayGoals": 2 }
+      ]
+    },
+    {
+      "year": 2022, "host": "QAT", "winner": "ARG", "runnerUp": "FRA", "third": "CRO", "fourth": "MAR",
+      "topScorer": "Kylian Mbappé", "topScorerGoals": 8,
+      "totalGoals": 172, "matchesPlayed": 64,
+      "keyMatches": [
+        { "round": "QF", "home": "CRO", "away": "BRA", "homeGoals": 1, "awayGoals": 1, "pens": "CRO" },
+        { "round": "QF", "home": "ARG", "away": "NED", "homeGoals": 2, "awayGoals": 2, "pens": "ARG" },
+        { "round": "QF", "home": "MAR", "away": "POR", "homeGoals": 1, "awayGoals": 0 },
+        { "round": "QF", "home": "FRA", "away": "ENG", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "SF", "home": "ARG", "away": "CRO", "homeGoals": 3, "awayGoals": 0 },
+        { "round": "SF", "home": "FRA", "away": "MAR", "homeGoals": 2, "awayGoals": 0 },
+        { "round": "3rd", "home": "CRO", "away": "MAR", "homeGoals": 2, "awayGoals": 1 },
+        { "round": "F", "home": "ARG", "away": "FRA", "homeGoals": 3, "awayGoals": 3, "pens": "ARG" }
+      ]
+    }
+  ],
+
+  "matches2026": [
+    { "id": 1, "group": "A", "homeTeam": "MEX", "awayTeam": "RSA", "homeGoals": 2, "awayGoals": 0, "date": "2026-06-11", "stage": "group", "matchday": 1 },
+    { "id": 2, "group": "A", "homeTeam": "KOR", "awayTeam": "CZE", "homeGoals": 2, "awayGoals": 1, "date": "2026-06-11", "stage": "group", "matchday": 1 },
+    { "id": 3, "group": "B", "homeTeam": "CAN", "awayTeam": "BIH", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-12", "stage": "group", "matchday": 1 },
+    { "id": 4, "group": "D", "homeTeam": "USA", "awayTeam": "PAR", "homeGoals": 4, "awayGoals": 1, "date": "2026-06-12", "stage": "group", "matchday": 1 },
+    { "id": 5, "group": "B", "homeTeam": "SUI", "awayTeam": "QAT", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-13", "stage": "group", "matchday": 1 },
+    { "id": 6, "group": "C", "homeTeam": "BRA", "awayTeam": "MAR", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-13", "stage": "group", "matchday": 1 },
+    { "id": 7, "group": "C", "homeTeam": "SCO", "awayTeam": "HAI", "homeGoals": 1, "awayGoals": 0, "date": "2026-06-13", "stage": "group", "matchday": 1 },
+    { "id": 8, "group": "D", "homeTeam": "AUS", "awayTeam": "TUR", "homeGoals": 2, "awayGoals": 0, "date": "2026-06-13", "stage": "group", "matchday": 1 },
+    { "id": 9, "group": "E", "homeTeam": "GER", "awayTeam": "CUW", "homeGoals": 7, "awayGoals": 1, "date": "2026-06-14", "stage": "group", "matchday": 1 },
+    { "id": 10, "group": "E", "homeTeam": "CIV", "awayTeam": "ECU", "homeGoals": 1, "awayGoals": 0, "date": "2026-06-14", "stage": "group", "matchday": 1 },
+    { "id": 11, "group": "F", "homeTeam": "NED", "awayTeam": "JPN", "homeGoals": 2, "awayGoals": 2, "date": "2026-06-14", "stage": "group", "matchday": 1 },
+    { "id": 12, "group": "F", "homeTeam": "SWE", "awayTeam": "TUN", "homeGoals": 5, "awayGoals": 1, "date": "2026-06-14", "stage": "group", "matchday": 1 },
+    { "id": 13, "group": "G", "homeTeam": "BEL", "awayTeam": "EGY", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-15", "stage": "group", "matchday": 1 },
+    { "id": 14, "group": "G", "homeTeam": "IRN", "awayTeam": "NZL", "homeGoals": 2, "awayGoals": 2, "date": "2026-06-15", "stage": "group", "matchday": 1 },
+    { "id": 15, "group": "H", "homeTeam": "ESP", "awayTeam": "CPV", "homeGoals": 0, "awayGoals": 0, "date": "2026-06-15", "stage": "group", "matchday": 1 },
+    { "id": 16, "group": "H", "homeTeam": "KSA", "awayTeam": "URU", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-15", "stage": "group", "matchday": 1 },
+    { "id": 17, "group": "I", "homeTeam": "FRA", "awayTeam": "SEN", "homeGoals": 3, "awayGoals": 1, "date": "2026-06-16", "stage": "group", "matchday": 1 },
+    { "id": 18, "group": "I", "homeTeam": "NOR", "awayTeam": "IRQ", "homeGoals": 4, "awayGoals": 1, "date": "2026-06-16", "stage": "group", "matchday": 1 },
+    { "id": 19, "group": "J", "homeTeam": "ARG", "awayTeam": "ALG", "homeGoals": 3, "awayGoals": 0, "date": "2026-06-16", "stage": "group", "matchday": 1 },
+    { "id": 20, "group": "J", "homeTeam": "AUT", "awayTeam": "JOR", "homeGoals": 3, "awayGoals": 1, "date": "2026-06-16", "stage": "group", "matchday": 1 },
+    { "id": 21, "group": "K", "homeTeam": "POR", "awayTeam": "COD", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-17", "stage": "group", "matchday": 1 },
+    { "id": 22, "group": "K", "homeTeam": "COL", "awayTeam": "UZB", "homeGoals": 3, "awayGoals": 1, "date": "2026-06-17", "stage": "group", "matchday": 1 },
+    { "id": 23, "group": "L", "homeTeam": "ENG", "awayTeam": "CRO", "homeGoals": 4, "awayGoals": 2, "date": "2026-06-17", "stage": "group", "matchday": 1 },
+    { "id": 24, "group": "L", "homeTeam": "GHA", "awayTeam": "PAN", "homeGoals": 1, "awayGoals": 0, "date": "2026-06-17", "stage": "group", "matchday": 1 },
+    { "id": 25, "group": "A", "homeTeam": "MEX", "awayTeam": "KOR", "homeGoals": 1, "awayGoals": 0, "date": "2026-06-18", "stage": "group", "matchday": 2 },
+    { "id": 26, "group": "A", "homeTeam": "CZE", "awayTeam": "RSA", "homeGoals": 1, "awayGoals": 1, "date": "2026-06-18", "stage": "group", "matchday": 2 },
+    { "id": 27, "group": "B", "homeTeam": "SUI", "awayTeam": "BIH", "homeGoals": 4, "awayGoals": 1, "date": "2026-06-18", "stage": "group", "matchday": 2 },
+    { "id": 28, "group": "B", "homeTeam": "CAN", "awayTeam": "QAT", "homeGoals": 6, "awayGoals": 0, "date": "2026-06-18", "stage": "group", "matchday": 2 },
+    { "id": 29, "group": "C", "homeTeam": "MAR", "awayTeam": "SCO", "homeGoals": 1, "awayGoals": 0, "date": "2026-06-19", "stage": "group", "matchday": 2 },
+    { "id": 30, "group": "C", "homeTeam": "BRA", "awayTeam": "HAI", "homeGoals": 3, "awayGoals": 0, "date": "2026-06-19", "stage": "group", "matchday": 2 },
+    { "id": 31, "group": "D", "homeTeam": "USA", "awayTeam": "AUS", "homeGoals": 2, "awayGoals": 0, "date": "2026-06-19", "stage": "group", "matchday": 2 },
+    { "id": 32, "group": "D", "homeTeam": "TUR", "awayTeam": "PAR", "homeGoals": 0, "awayGoals": 1, "date": "2026-06-19", "stage": "group", "matchday": 2 },
+    { "id": 33, "group": "E", "homeTeam": "GER", "awayTeam": "CIV", "homeGoals": 2, "awayGoals": 1, "date": "2026-06-20", "stage": "group", "matchday": 2 },
+    { "id": 34, "group": "E", "homeTeam": "ECU", "awayTeam": "CUW", "homeGoals": 0, "awayGoals": 0, "date": "2026-06-20", "stage": "group", "matchday": 2 },
+    { "id": 35, "group": "F", "homeTeam": "NED", "awayTeam": "SWE", "homeGoals": 5, "awayGoals": 1, "date": "2026-06-20", "stage": "group", "matchday": 2 },
+    { "id": 36, "group": "F", "homeTeam": "JPN", "awayTeam": "TUN", "homeGoals": 4, "awayGoals": 0, "date": "2026-06-20", "stage": "group", "matchday": 2 },
+    { "id": 37, "group": "G", "homeTeam": "BEL", "awayTeam": "IRN", "homeGoals": 0, "awayGoals": 0, "date": "2026-06-21", "stage": "group", "matchday": 2 },
+    { "id": 38, "group": "G", "homeTeam": "EGY", "awayTeam": "NZL", "homeGoals": 3, "awayGoals": 1, "date": "2026-06-21", "stage": "group", "matchday": 2 },
+    { "id": 39, "group": "H", "homeTeam": "ESP", "awayTeam": "KSA", "homeGoals": 4, "awayGoals": 0, "date": "2026-06-21", "stage": "group", "matchday": 2 },
+    { "id": 40, "group": "H", "homeTeam": "URU", "awayTeam": "CPV", "homeGoals": 2, "awayGoals": 2, "date": "2026-06-21", "stage": "group", "matchday": 2 },
+    { "id": 41, "group": "J", "homeTeam": "ARG", "awayTeam": "AUT", "homeGoals": 2, "awayGoals": 0, "date": "2026-06-22", "stage": "group", "matchday": 2 }
+  ]
+}

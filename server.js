@@ -7,6 +7,7 @@ const parentsRoutes = require("./routes/parents");
 const activitiesRoutes = require("./routes/activities");
 const statsRoutes = require("./routes/stats");
 const transferRoutes = require("./routes/transferRoutes"); // riktig import
+const footballRoutes = require("./routes/football");
 
 const app = express();
 const port = process.env.PORT || 3002;
@@ -45,7 +46,8 @@ app.get("/", (req, res) => {
       parents: "/api/parents",
       activities: "/api/activities",
       stats: "/api/stats",
-      transfer: "/api/transfer"
+      transfer: "/api/transfer",
+      football: "/api/football"
     },
   });
 });
@@ -56,6 +58,7 @@ app.use("/api/parents", parentsRoutes);
 app.use("/api/activities", activitiesRoutes);
 app.use("/api/stats", statsRoutes);
 app.use("/api", transferRoutes); // riktig plassering
+app.use("/api/football", footballRoutes);
 
 // 404 handler
 app.use((req, res) => {

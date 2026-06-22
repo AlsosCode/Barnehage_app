@@ -109,6 +109,17 @@ export default function TabLayout() {
         }}
       />
 
+      {/* World Cup Predictor - visible to everyone */}
+      <Tabs.Screen
+        name="football"
+        options={{
+          title: 'World Cup',
+          tabBarIcon: ({ color }) => (
+            <IconSymbol size={28} name="soccerball" color={color} />
+          ),
+        }}
+      />
+
       {/* Feed - visible for both guest and admin */}
       <Tabs.Screen
         name="feed"
